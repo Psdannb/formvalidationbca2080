@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>From Validation</title>
+  </head>
+  <body>
+    <form id="signupform">
+      <input type="text" id="username" placeholder="Enter your username" />
+      <input type="email" id="email" placeholder="Enter your email" />
+      <input type="password" id="password" placeholder="Enter your password" />
+      <input
+        type="password"
+        id="cpassword"
+        placeholder="Rewrite your password"
+      />
+      <select id="faculty">
+        <option disabled selected>Select the faculty</option>
+        <option value="bca">BCA</option>
+        <option value="bim">BIM</option>
+        <option value="csit">CSIT</option>
+      </select>
+      <label>Gender</label>
+      <input type="radio" name="gender" class="gender" value="M" />
+      <label>M</label>
+      <input type="radio" name="gender" class="gender" value="F" />
+      <label>F</label>
+      <!-- <input type="submit" /> -->
+      <button>Submit</button>
+    </form>
+    <p id="res">here i will display response</p>
+    <script src="form.js"></script>
+  </body>
+</html>
