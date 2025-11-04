@@ -6,30 +6,41 @@
     <title>From Validation</title>
   </head>
   <body>
-    <form id="signupform">
-      <input type="text" id="username" placeholder="Enter your username" />
-      <input type="email" id="email" placeholder="Enter your email" />
-      <input type="password" id="password" placeholder="Enter your password" />
+    <form id="signupform" action="index.php" method="get">
+      <input
+        type="text"
+        id="username"
+        placeholder="Enter your username"
+        required
+      />
+      <input type="email" id="email" placeholder="Enter your email" required />
+      <input
+        type="password"
+        id="password"
+        placeholder="Enter your password"
+        required
+      />
       <input
         type="password"
         id="cpassword"
         placeholder="Rewrite your password"
+        required
       />
-      <select id="faculty">
+      <select id="faculty" required>
         <option disabled selected>Select the faculty</option>
         <option value="bca">BCA</option>
         <option value="bim">BIM</option>
         <option value="csit">CSIT</option>
       </select>
       <label>Gender</label>
-      <input type="radio" name="gender" class="gender" value="M" />
+      <input type="radio" name="gender" class="gender" value="Male" />
       <label>M</label>
-      <input type="radio" name="gender" class="gender" value="F" />
+      <input type="radio" name="gender" class="gender" value="Female" />
       <label>F</label>
       <!-- <input type="submit" /> -->
       <button>Submit</button>
     </form>
-    <p id="res">here i will display response</p>
+    <p id="res"></p>
     <script src="form.js"></script>
   </body>
 </html>
